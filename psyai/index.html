@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PsyAI · Kent Matthew Reese</title>
+<style>
+*{box-sizing:border-box}
+body{margin:auto;width:min(1080px,89%);background:#faf9f4;color:#163d39;font:17px/1.6 system-ui,sans-serif}
+header,footer{display:flex;justify-content:space-between;align-items:center;padding:24px 0;gap:12px;font-size:14px}
+header,section{border-bottom:1px solid #cedbd4}
+header b{font: bold 22px Georgia}
+span,figcaption{font:bold 12px/1.5 system-ui;letter-spacing:.13em;text-transform:uppercase;color:#286b61}
+section{display:grid;grid-template-columns:1fr 2fr;gap:6%;padding:40px 0}
+.hero{grid-template-columns:1fr 1fr;align-items:center;padding:7% 0}
+h1,h2{font:normal 34px/1.12 Georgia;margin:0;letter-spacing:-.035em}
+h1{font-size:clamp(74px,9vw,122px);letter-spacing:-.065em}
+p{margin:0;color:#344e4c}
+p+p{margin-top:16px}
+.hero p{font-size:21px;margin-top:18px}
+figure{margin:0;background:#dcebe3;border-radius:24px;padding:8%}
+blockquote{margin:20px 0 0;background:white;border-radius:18px 18px 18px 2px;padding:15px 20px;width:90%;font-size:16px}
+blockquote:first-of-type{margin-left:auto;background:#18584f;color:white;border-radius:18px 18px 2px 18px}
+blockquote b{display:block;font-size:13px;margin-bottom:4px}
+footer{color:#47615b}
+@media(max-width:760px){section,.hero{grid-template-columns:1fr;gap:24px;padding:32px 0}h2{font-size:30px}blockquote{width:96%}}
+</style>
+<header><b>Ψ &nbsp; PsyAI</b>Kent Matthew Reese</header>
+<main>
+<section class="hero">
+<div><span>Independent project · Prototype</span>
+<h1>PsyAI</h1>
+<p>I’m building a conversational AI prototype to explore how people might reflect on difficult experiences and choose their own next steps between mental health appointments.</p></div>
+<figure><figcaption>Illustrative conversation</figcaption>
+<blockquote><b>Student</b>I failed my exam. I know I need a plan, but right now I just want to vent.</blockquote>
+<blockquote><b>PsyAI</b>We can leave the plan for later. What’s been going through your mind since you saw the grade?</blockquote>
+</figure>
+</section>
+<section><h2>Why I started</h2>
+<p>My interest in psychiatry led me to a question I could test with software. Can an AI recognize when someone wants to be heard? Drawing on my own framework, which I call moral agentic psychology, I designed PsyAI to ask what matters to the person and let them decide when they’re ready to act.</p></section>
+<section><h2>How it works</h2>
+<div><p><strong>Conversation.</strong> The app combines recent messages with instructions for a language model. I can change the conversational style and test the same situation again to see how the response changes.</p>
+<p><strong>Memory.</strong> A user can save a goal, such as meeting with a professor. In a later chat, PsyAI can draw on that goal. The user can pause memory or remove the goal.</p>
+<p><strong>Review.</strong> I built a separate view to simulate clinician review. It shows the original message alongside a proposed profile entry so a reviewer can check what the person actually said before accepting or dismissing it.</p></div></section>
+<section><h2>What I’m testing</h2>
+<div><p>In the exam example, a detailed study schedule would miss the student’s request. I use fictional adult scenarios to check whether PsyAI respects requests like this, avoids making assumptions and recognizes when to encourage human support.</p>
+<p><strong>Current limits.</strong> PsyAI is a local development prototype. It has not been clinically validated. It can miss signs of distress, and no clinician monitors the chat or receives alerts.</p></div></section>
+</main>
+<footer>Kent Matthew Reese <small>PsyAI · 2026</small></footer>
+</html>
